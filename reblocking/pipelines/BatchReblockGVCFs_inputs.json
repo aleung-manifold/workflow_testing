@@ -1,0 +1,7 @@
+{
+  "BatchReblockGVCFs.sample_csv": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/synthetic_bge_data/ProgramX_BGE_WGS_SAMPLE.csv",
+  "BatchReblockGVCFs.ref_fasta": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/refs/Homo_sapiens_assembly38.fasta",
+  "BatchReblockGVCFs.ref_fasta_index": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/refs/Homo_sapiens_assembly38.fasta.fai",
+  "BatchReblockGVCFs.ref_dict": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/refs/Homo_sapiens_assembly38.dict",
+  "BatchReblockGVCFs.cloud_provider": "aws"
+}

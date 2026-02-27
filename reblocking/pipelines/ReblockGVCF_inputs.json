@@ -1,0 +1,8 @@
+{
+  "ReblockGVCF.gvcf": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/synthetic_bge_data/fastqs/RP-3618.MOC24310.BGE.hard-filtered.gvcf.gz",
+  "ReblockGVCF.gvcf_index": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/synthetic_bge_data/fastqs/RP-3618.MOC24310.BGE.hard-filtered.gvcf.gz.tbi",
+  "ReblockGVCF.ref_fasta": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/refs/Homo_sapiens_assembly38.fasta",
+  "ReblockGVCF.ref_fasta_index": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/refs/Homo_sapiens_assembly38.fasta.fai",
+  "ReblockGVCF.ref_dict": "s3://manifold-ai-sc-manifold-stage-platform-storage/research/projects/11549/refs/Homo_sapiens_assembly38.dict",
+  "ReblockGVCF.cloud_provider": "aws"
+}

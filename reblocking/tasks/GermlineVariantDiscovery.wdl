@@ -154,7 +154,7 @@ task HaplotypeCaller_GATK4_VCF {
       ~{if defined(dragstr_model) then "--dragstr-params-path " + dragstr_model else ""} \
       -GQB 10 -GQB 20 -GQB 30 -GQB 40 -GQB 50 -GQB 60 -GQB 70 -GQB 80 -GQB 90 \
       ~{true="-ERC GVCF" false="" make_gvcf} \
-      ~{bamout_arg}
+      ~{bamout_arg} 
 
     # Cromwell doesn't like optional task outputs, so we have to touch this file.
     touch ~{vcf_basename}.bamout.bam
@@ -252,7 +252,9 @@ task Reblock {
       ~{annotations_to_remove_command} \
       ~{"--tree-score-threshold-to-no-call " + tree_score_cutoff} \
       ~{if move_filters_to_genotypes then "--add-site-filters-to-genotype" else ""} \
-      -O ~{output_vcf_filename}
+      -O ~{output_vcf_filename} \
+      --use-jdk-deflater \
+      --use-jdk-inflater 
   }
 
   runtime {

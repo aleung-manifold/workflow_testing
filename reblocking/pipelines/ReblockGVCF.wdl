@@ -1,8 +1,8 @@
 version 1.0
 
-import "../../../../../../tasks/wdl/GermlineVariantDiscovery.wdl" as Calling
-import "../../../../../../tasks/wdl/Qc.wdl" as QC
-import "../../../../../../tasks/wdl/Utilities.wdl" as utils
+import "../tasks/GermlineVariantDiscovery.wdl" as Calling
+import "../tasks/Qc.wdl" as QC
+import "../tasks/Utilities.wdl" as utils
 
 workflow ReblockGVCF {
 
